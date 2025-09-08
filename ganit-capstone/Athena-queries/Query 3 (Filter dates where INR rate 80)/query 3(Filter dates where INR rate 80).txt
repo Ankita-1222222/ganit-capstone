@@ -1,0 +1,2 @@
+--Filter dates where INR rate >80
+SELECT date, INR FROM ganit_currency_data WHERE INR > 80 ORDER BY date;

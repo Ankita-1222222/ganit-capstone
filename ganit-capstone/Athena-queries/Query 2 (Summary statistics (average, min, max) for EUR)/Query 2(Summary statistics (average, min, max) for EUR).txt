@@ -1,0 +1,6 @@
+--Summary statistics (average, min, max) for EUR
+SELECT 
+  AVG(EUR) AS avg_eur,
+  MIN(EUR) AS min_eur,
+  MAX(EUR) AS max_eur
+FROM ganit_currency_data;
